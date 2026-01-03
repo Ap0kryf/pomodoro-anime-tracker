@@ -1,0 +1,18 @@
+# Игнорируемые файлы
+*.exe
+*.out
+pomodoro
+vendor/
+.DS_Store
+*.log
+
+# Игнорируем музыку (чтобы не загружать большие файлы)
+assets/music/*
+!assets/music/.gitkeep
+
+# Игнорируем конфигурационные файлы (если есть)
+config.json
+.env
+
+# Go файлы
+go.sum
